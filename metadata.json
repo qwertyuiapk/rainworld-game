@@ -1,0 +1,6 @@
+{
+  "name": "Rainworld Procedural Survival",
+  "description": "A procedural animation physics survival game inspired by Rain World with dynamic inverse kinematics creature motion, food cycles, shelter hibernation, and rain storms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
